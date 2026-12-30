@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+input/
+results/
+*.wav
+*.mp3
+*.json
+*.csv
+*.txt
+!requirements.txt
